@@ -1,0 +1,46 @@
+---
+layout: page
+title: Integrations
+permalink: /integrations/
+eyebrow: Integrations
+heading: Kai works inside the systems you already run.
+lede: Kai connects to your business tools through the Model Context Protocol (MCP), the open standard for giving AI agents governed access to data and actions.
+description: Kai connects to Salesforce, HubSpot, Microsoft Dynamics 365, Zoho CRM, Oracle NetSuite and other systems through the Model Context Protocol (MCP).
+---
+<div class="card-grid">
+  {% for item in site.data.integrations.items %}
+  <div class="card reveal">
+    <div class="card-top">
+      {% if item.logo and item.logo != "" %}
+      <img class="integration-logo" src="{{ item.logo | relative_url }}" alt="{{ item.name | escape }} logo">
+      {% else %}
+      <div class="logo-placeholder" role="img" aria-label="{{ item.name | escape }} logo placeholder">{{ item.logo_placeholder }}</div>
+      {% endif %}
+      <span class="tag">{{ item.category }}</span>
+    </div>
+    <h2 class="card-title">{{ item.name | escape }}</h2>
+    <p>{{ item.description }}</p>
+    <span class="fine-print push-down">CONNECTS VIA MCP</span>
+  </div>
+  {% endfor %}
+  <div class="card card-dark reveal">
+    <div class="eyebrow eyebrow-light">YOUR SYSTEM</div>
+    <h2 class="card-title">Runs on something else?</h2>
+    <p>If your CRM, ERP or helpdesk has an MCP server, Kai can plug into it. Tell us what you run.</p>
+    <a class="btn btn-lilac btn-start push-down" href="{{ '/contact/' | relative_url }}">Contact us</a>
+  </div>
+</div>
+
+{% if site.data.integrations.note and site.data.integrations.note != "" %}
+<p class="fine-print">{{ site.data.integrations.note }}</p>
+{% endif %}
+
+<div class="connects">
+  <div class="eyebrow">HOW IT CONNECTS</div>
+  <h2 class="reveal">One open standard, so Kai reads and updates the record itself.</h2>
+  <ol class="step-columns">
+    <li><span class="step-number" aria-hidden="true">1</span><strong>Connect</strong><p>Authorise Kai with your own account. It sees what that account is allowed to see.</p></li>
+    <li><span class="step-number" aria-hidden="true">2</span><strong>Set the limits</strong><p>In the Strategy Center, decide what Kai may look up and what it may change.</p></li>
+    <li><span class="step-number" aria-hidden="true">3</span><strong>Let it work</strong><p>Mid-conversation, Kai checks the order, updates the case and tells the customer it is done.</p></li>
+  </ol>
+</div>

@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<div class="masthead">
+  {% include header.html %}
+  <div class="masthead-inner narrow">
+    <div class="eyebrow eyebrow-light"><a href="{{ '/blog/' | relative_url }}">BLOG</a></div>
+    <h1 class="post-title">{{ page.title | escape }}</h1>
+    <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time>{% if page.author %} · {{ page.author | escape }}{% endif %}</p>
+  </div>
+</div>
+<main id="main" class="page-main narrow">
+  <article class="prose">
+    {% if page.cover %}<img class="post-cover" src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | escape }}">{% endif %}
+    {{ content }}
+  </article>
+  <p><a class="btn btn-outline" href="{{ '/blog/' | relative_url }}">All posts</a></p>
+</main>

@@ -1,0 +1,50 @@
+<section id="teams" class="section">
+  <div class="container stack-md" data-audiences>
+    <div class="audience-head">
+      <div class="section-head">
+        <div class="eyebrow">04 / WHO IS FLYING</div>
+        <h2 class="display display-lg reveal">Pick your seat.</h2>
+      </div>
+      <div class="segmented" role="group" aria-label="Audience">
+        <button type="button" aria-pressed="true" data-audience="biz">I run the business</button>
+        <button type="button" aria-pressed="false" data-audience="dev">I build the stack</button>
+      </div>
+    </div>
+
+    <div class="audience-panel" data-audience-panel="biz">
+      <div class="audience-copy">
+        <h3 class="display display-md">Shopify for Communications.</h3>
+        <p>You didn't need an engineering team to open a store. You shouldn't need one to run customer support. Choose your channels, tell Kai your policies, and open for conversations.</p>
+        <a class="btn btn-dark" href="#tell">Tell Kai about your business</a>
+      </div>
+      <ol class="step-rows">
+        <li><span class="step-number" aria-hidden="true">1</span><div><strong>Connect your channels</strong><p>Email, chat and phone, feeding one conversation.</p></div></li>
+        <li><span class="step-number" aria-hidden="true">2</span><div><strong>Set the strategy</strong><p>Goals, guardrails and handoffs in the Strategy Center, in plain language.</p></div></li>
+        <li><span class="step-number" aria-hidden="true">3</span><div><strong>Engage autopilot</strong><p>Kai handles support and inbound communications. You watch the outcomes and adjust the heading.</p></div></li>
+      </ol>
+    </div>
+
+    <div class="audience-panel" data-audience-panel="dev" hidden>
+      <div class="audience-copy">
+        <h3 class="display display-md">GitHub Copilot for Communications.</h3>
+        <p>Kai works beside your stack the way a copilot works beside your editor. It drafts, acts and hands control back when you want it, with one conversation object behind every channel instead of three integrations to stitch together.</p>
+        <a class="btn btn-dark" href="#tell">Tell Kai about your stack</a>
+      </div>
+      <div class="code-card">
+        <div class="code-card-head"><span>strategy.kai</span><span>ILLUSTRATIVE, NOT FINAL SYNTAX</span></div>
+<pre><code><span class="code-comment"># one conversation, any channel</span>
+conversation:
+  channels: [email, chat, voice]
+  context: <span class="code-value">shared</span>
+
+strategy:
+  goals: [resolve, confirm, close]
+  guardrails:
+    refund_limit: <span class="code-value">[YOUR LIMIT]</span>
+  escalate:
+    to_call: when chat stalls
+    to_human: <span class="code-value">[YOUR CASES]</span></code></pre>
+      </div>
+    </div>
+  </div>
+</section>

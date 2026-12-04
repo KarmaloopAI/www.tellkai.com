@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<div class="masthead">
+  {% include header.html %}
+  <div class="masthead-inner{% if page.narrow %} narrow{% endif %}">
+    <div class="eyebrow eyebrow-light">{{ page.eyebrow | upcase }}</div>
+    <h1>{{ page.heading | default: page.title | escape }}</h1>
+    {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+  </div>
+</div>
+<main id="main" class="page-main{% if page.narrow %} narrow{% endif %}">
+  {{ content }}
+</main>

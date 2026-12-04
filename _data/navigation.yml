@@ -1,0 +1,32 @@
+header:
+  - title: Product
+    url: /
+  - title: Integrations
+    url: /integrations/
+  - title: Pricing
+    url: /pricing/
+  - title: Blog
+    url: /blog/
+
+footer:
+  - heading: Product
+    links:
+      - title: Overview
+        url: /
+      - title: Integrations
+        url: /integrations/
+      - title: Pricing
+        url: /pricing/
+  - heading: Company
+    links:
+      - title: Blog
+        url: /blog/
+      - title: Contact us
+        url: /contact/
+  - heading: Legal
+    cookie_settings: true
+    links:
+      - title: Terms & Conditions
+        url: /terms/
+      - title: Privacy Policy
+        url: /privacy/

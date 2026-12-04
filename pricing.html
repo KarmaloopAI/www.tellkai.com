@@ -1,0 +1,30 @@
+---
+layout: page
+title: Pricing
+permalink: /pricing/
+eyebrow: Pricing
+heading: Start free. Pay when Kai is doing real work.
+lede: Try Kai free. Sign up, connect a channel and let it take its first conversations before you spend anything.
+description: Start free with Kai. Connect a channel and let Kai take its first conversations before you spend anything.
+---
+<div class="card-grid">
+  {% for plan in site.data.pricing.plans %}
+  <div class="card plan reveal{% if plan.featured %} card-dark card-featured{% endif %}">
+    <h2 class="eyebrow{% if plan.featured %} eyebrow-light{% endif %}">{{ plan.name }}</h2>
+    <div class="plan-price">{% if plan.trial %}{{ site.app.trial_days }} days{% else %}{{ plan.price }}{% endif %}</div>
+    <p>{{ plan.summary }}</p>
+    <ul class="plan-features">
+      {% for feature in plan.features %}<li>{{ feature }}</li>{% endfor %}
+    </ul>
+    {% if plan.cta == "contact" %}
+    <a class="btn btn-outline btn-block push-down" href="{{ '/contact/' | relative_url }}">Contact us</a>
+    {% else %}
+    <a class="btn {% if plan.featured %}btn-lilac{% else %}btn-outline{% endif %} btn-block push-down" href="{{ site.app.sign_up_url }}">Start your {{ site.app.trial_days }}-day free trial</a>
+    {% endif %}
+  </div>
+  {% endfor %}
+</div>
+
+{% if site.data.pricing.note and site.data.pricing.note != "" %}
+<p class="fine-print">{{ site.data.pricing.note }}</p>
+{% endif %}

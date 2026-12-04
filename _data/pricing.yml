@@ -1,0 +1,23 @@
+# Everything in [BRACKETS] is a placeholder from the design. Replace before launch,
+# then set `note` to "" to remove the line under the cards.
+note: PLACEHOLDER PLANS · REPLACE NAMES, PRICES AND INCLUSIONS BEFORE LAUNCH
+
+plans:
+  - name: FREE TRIAL
+    trial: true          # price shows app.trial_days from _config.yml
+    summary: "For getting your first channel answered. [TRIAL LIMITS]"
+    features: ["[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]"]
+    cta: signup
+    featured: false
+  - name: "[PLAN NAME]"
+    price: "[YOUR PRICE]"
+    summary: "For teams running support on email, chat and voice. [BILLING PERIOD]"
+    features: ["[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]"]
+    cta: signup
+    featured: true
+  - name: "[PLAN NAME]"
+    price: "[YOUR PRICE]"
+    summary: "For higher volumes and custom integrations. [TERMS]"
+    features: ["[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]"]
+    cta: contact
+    featured: false

@@ -1,0 +1,27 @@
+---
+layout: page
+title: Blog
+permalink: /blog/
+eyebrow: Blog
+heading: Field notes on support that runs itself.
+lede: What we learn building Kai, and what teams learn running it.
+description: Field notes on customer support that runs itself, from the team building Kai.
+---
+{% if site.posts.size > 0 %}
+<div class="card-grid">
+  {% for post in site.posts %}
+  <article class="card post-card reveal">
+    {% if post.cover %}<img class="post-card-cover" src="{{ post.cover | relative_url }}" alt="{{ post.cover_alt | escape }}" loading="lazy">{% endif %}
+    <span class="fine-print"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %b %Y' | upcase }}</time>{% if post.author %} · {{ post.author | upcase | escape }}{% endif %}</span>
+    <h2 class="card-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+    <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 28 }}</p>
+  </article>
+  {% endfor %}
+</div>
+{% else %}
+<div class="empty-state">
+  <h2 class="card-title">No posts yet.</h2>
+  <p>Check back soon.</p>
+  <a class="btn btn-outline" href="{{ '/' | relative_url }}">See what Kai does</a>
+</div>
+{% endif %}

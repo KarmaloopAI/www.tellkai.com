@@ -1,0 +1,99 @@
+<section id="thread" class="section section-ruled section-tint">
+  <div class="container stack-lg">
+    <div class="section-head section-head-wide">
+      <div class="eyebrow">02 / CONTEXT THAT TRAVELS</div>
+      <h2 class="display display-lg reveal">Start on email. Move to chat. Escalate to a call. Never start over.</h2>
+      <p class="section-lede reveal">Customers change channels whenever it suits them. Kai keeps one conversation underneath, so the call already knows what the email said.</p>
+    </div>
+
+    <div class="thread-demo reveal" data-thread>
+      <div class="thread-chat">
+        <div class="thread-tabs" role="group" aria-label="Channel">
+          <button type="button" class="thread-tab" aria-pressed="true" data-channel="0"><span class="thread-tab-dot"></span>EMAIL 09:12</button>
+          <button type="button" class="thread-tab" aria-pressed="false" data-channel="1"><span class="thread-tab-dot"></span>CHAT 14:10</button>
+          <button type="button" class="thread-tab" aria-pressed="false" data-channel="2"><span class="thread-tab-dot"></span>CALL 14:26</button>
+        </div>
+        <div class="thread-body">
+          <div class="thread-panel" data-panel="0">
+            <div class="msg msg-customer">
+              <div class="msg-meta">MAYA · EMAIL · SUBJECT: WRONG FRAME SIZE</div>
+              <p>Hi, my bike frame arrived in a large and I ordered a medium. Can I swap it? Also, is the commuter rack still on offer?</p>
+            </div>
+            <div class="msg msg-kai">
+              <div class="msg-meta">KAI · REPLY BY EMAIL</div>
+              <p>Sorry about that, Maya. I've set up the swap for a medium and attached a prepaid return label. The rack offer runs through Friday. Want me to add one?</p>
+            </div>
+            <div class="msg msg-actions">
+              <span>ACTION: SWAP CREATED</span>
+              <span>ACTION: LABEL SENT</span>
+            </div>
+          </div>
+          <div class="thread-panel" data-panel="1" hidden>
+            <div class="msg msg-customer">
+              <div class="msg-meta">MAYA · WEBSITE CHAT</div>
+              <p>Got the label, thanks. Yes to the rack. Can it ship with the new frame?</p>
+            </div>
+            <div class="msg msg-kai">
+              <div class="msg-meta">KAI · CHAT</div>
+              <p>Done. The rack now rides with your medium frame, same address as the original order. Here's a payment link for the rack.</p>
+            </div>
+            <div class="msg msg-actions">
+              <span>NO RE-ASKING: ORDER, SIZE, ADDRESS</span>
+              <span>ACTION: RACK ADDED</span>
+            </div>
+          </div>
+          <div class="thread-panel" data-panel="2" hidden>
+            <div class="msg msg-call">
+              <svg aria-hidden="true" width="120" height="36" viewBox="0 0 120 36" fill="#8B5CF6">
+                {% assign delays = "-.9,-.2,-.6,-.1,-.75,-.35,-.5,-.05,-.65,-.3" | split: "," %}
+                {% for delay in delays %}<rect class="wave-bar" x="{{ forloop.index0 | times: 12 | plus: 2 }}" y="4" width="6" height="28" rx="3" style="animation-delay: {{ delay }}s"/>{% endfor %}
+              </svg>
+              <div>LIVE CALL · MAYA DIALLED IN</div>
+            </div>
+            <div class="msg msg-customer">
+              <div class="msg-meta">MAYA · VOICE</div>
+              <p>"Hi, that payment link didn't work for me."</p>
+            </div>
+            <div class="msg msg-kai">
+              <div class="msg-meta">KAI · VOICE</div>
+              <p>"Hi Maya. I can see the link I sent in chat failed a few minutes ago. Let's take the payment now, so the rack still ships with your medium frame."</p>
+            </div>
+          </div>
+          <div class="thread-caption">ILLUSTRATIVE CONVERSATION</div>
+        </div>
+      </div>
+
+      <aside class="thread-context" aria-label="Context Kai is carrying">
+        <div class="thread-context-head"><span>CONTEXT KAI IS CARRYING</span><span class="dot dot-small blink"></span></div>
+        <div class="thread-context-title">Maya · frame swap + rack</div>
+        <div>
+          <div class="ledger" data-from="0"><span>EMAIL</span><span>Ordered medium, received large. Swap created, label sent.</span></div>
+          <div class="ledger" data-from="0"><span>EMAIL</span><span>Asked about the commuter rack offer. Open question.</span></div>
+          <div class="ledger" data-from="1" data-on="false"><span>CHAT</span><span>Said yes to the rack. Added to the swap shipment, payment link sent.</span></div>
+          <div class="ledger" data-from="2" data-on="false"><span>CALL</span><span>Payment link failed. Paid by phone. Rack ships with the frame.</span></div>
+        </div>
+        <p class="thread-context-note">The channel changes. This panel doesn't reset.</p>
+      </aside>
+    </div>
+
+    <div class="compare">
+      <div class="compare-copy reveal">
+        <h3 class="display display-sm">A voice-only agent picks up at zero.</h3>
+        <p>It can talk, but it has only ever heard the call. The email from this morning and the chat from ten minutes ago happened somewhere else, so your customer explains it all again.</p>
+      </div>
+      <div class="compare-table reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">WHEN THE PHONE RINGS</th><th scope="col">VOICE ONLY</th><th scope="col">KAI</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Knows what this morning's email said</th><td>No</td><td>Yes</td></tr>
+            <tr><th scope="row">Continues the chat without re-asking</th><td>No</td><td>Yes</td></tr>
+            <tr><th scope="row">Escalates text to a call mid-conversation</th><td>No</td><td>Yes</td></tr>
+            <tr><th scope="row">One strategy across every channel</th><td>Voice only</td><td>Yes</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>

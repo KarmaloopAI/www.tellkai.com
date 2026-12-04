@@ -1,0 +1,30 @@
+# One card per integration. To show a real logo, put the file in assets/img/ and
+# set `logo: /assets/img/<file>`; until then a placeholder box is shown.
+note: "[CONFIRM EACH INTEGRATION BEFORE LAUNCH] · PRODUCT NAMES AND LOGOS BELONG TO THEIR OWNERS"
+
+items:
+  - name: Salesforce
+    category: CRM
+    logo: ""
+    logo_placeholder: "[SALESFORCE LOGO]"
+    description: Find the customer, read the case history and log the outcome when the ticket closes.
+  - name: HubSpot
+    category: CRM
+    logo: ""
+    logo_placeholder: "[HUBSPOT LOGO]"
+    description: Pull contact and ticket context into the conversation, and keep the ticket current as Kai works it.
+  - name: Microsoft Dynamics 365
+    category: CRM + ERP
+    logo: ""
+    logo_placeholder: "[DYNAMICS 365 LOGO]"
+    description: Customer service cases on one side, orders and invoices on the other, in the same conversation.
+  - name: Zoho CRM
+    category: CRM
+    logo: ""
+    logo_placeholder: "[ZOHO LOGO]"
+    description: Look up the account and keep its record up to date after every call, chat or email.
+  - name: Oracle NetSuite
+    category: ERP
+    logo: ""
+    logo_placeholder: "[NETSUITE LOGO]"
+    description: Check orders, invoices and stock before Kai answers, so the answer is the real one.

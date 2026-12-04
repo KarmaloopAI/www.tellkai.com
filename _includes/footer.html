@@ -1,0 +1,26 @@
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-cols">
+      <div class="site-footer-brand">
+        {% include logo.html pad="#120B27" %}
+        <p>Autopilot for Communications. Customer support that runs itself.</p>
+      </div>
+      {% for column in site.data.navigation.footer %}
+      <div class="site-footer-col">
+        <div class="site-footer-heading">{{ column.heading | upcase }}</div>
+        {% for link in column.links %}
+        <a href="{{ link.url | relative_url }}">{{ link.title | escape }}</a>
+        {% endfor %}
+        {% if column.cookie_settings %}
+        <button type="button" class="link-button" data-cookie-settings hidden>Cookie settings</button>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    {% assign owner = site.company.legal_name %}
+    {% if owner == nil or owner == "" %}{% assign owner = site.title %}{% endif %}
+    <div class="site-footer-base">
+      <span>© {{ site.time | date: '%Y' }} {{ owner | upcase }}</span><span>TELLKAI.COM</span>
+    </div>
+  </div>
+</footer>

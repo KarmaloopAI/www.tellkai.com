@@ -1,0 +1,8 @@
+---
+layout: page
+---
+<div class="prose legal">
+  {% if page.draft_notice %}<div class="draft-notice">TEMPLATE DRAFT, NOT LEGAL ADVICE · HAVE A QUALIFIED LAWYER REVIEW AND COMPLETE THIS BEFORE PUBLISHING</div>{% endif %}
+  <p class="fine-print">LAST UPDATED: {{ page.last_updated }}</p>
+  {{ content }}
+</div>

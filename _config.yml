@@ -1,0 +1,59 @@
+# Site identity
+title: Kai
+tagline: Customer support on autopilot
+description: >-
+  Kai handles customer support and inbound communications across email, chat and
+  voice, with one context from start to finish.
+url: https://tellkai.com
+baseurl: ""
+lang: en
+locale: en_US
+timezone: Etc/UTC
+
+# Company details. Anything left blank is hidden or falls back to "Kai".
+company:
+  legal_name: Gritsa Ltd   # shown in the footer copyright line
+  support_email: support@tellkai.com
+  phone: ""               # e.g. "+1 555 010 0000"; the phone card is hidden while blank
+  support_hours: ""       # e.g. "Mon to Fri, 9:00 to 18:00 IST"
+
+# The product app
+app:
+  sign_in_url: https://app.tellkai.com/auth/
+  sign_up_url: https://app.tellkai.com/auth/?mode=signup
+  trial_days: 14
+
+# SEO (jekyll-seo-tag)
+logo: /assets/img/apple-touch-icon.png
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      image: /assets/img/og-image.png
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+permalink: /blog/:title/
+
+# GitHub Pages applies a default theme unless this is explicitly empty.
+theme: null
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+
+# Jekyll 3 (GitHub Pages) replaces the default exclude list, so list everything.
+exclude:
+  - design/
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - node_modules/

@@ -1,0 +1,23 @@
+---
+layout: page
+title: Contact us
+permalink: /contact/
+eyebrow: Contact us
+heading: Talk to a person.
+lede: "Questions about Kai, your account or anything on this site: get in touch."
+description: Questions about Kai, your account or anything on tellkai.com. Get in touch with a person.
+---
+<div class="card-grid">
+  {% if site.company.phone and site.company.phone != "" %}
+  <div class="card">
+    <h2 class="eyebrow">PHONE</h2>
+    <a class="contact-value" href="tel:{{ site.company.phone | remove: ' ' | remove: '-' | remove: '(' | remove: ')' }}">{{ site.company.phone }}</a>
+    {% if site.company.support_hours and site.company.support_hours != "" %}<span class="fine-print">{{ site.company.support_hours | upcase }}</span>{% endif %}
+  </div>
+  {% endif %}
+  <div class="card">
+    <h2 class="eyebrow">EMAIL</h2>
+    <a class="contact-value" href="mailto:{{ site.company.support_email }}">{{ site.company.support_email | replace: '@', '<wbr>@' }}</a>
+    <span class="fine-print">WE READ EVERYTHING SENT HERE</span>
+  </div>
+</div>

@@ -1,0 +1,86 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 6727,
+      "title": "tellkai.com — Home",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Integrations.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 2433,
+      "title": "Integrations",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Pricing.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 1721,
+      "title": "Pricing",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Blog.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 1475,
+      "title": "Blog",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Contact.dc.html",
+      "x": 6080,
+      "y": 0,
+      "w": 1440,
+      "h": 1189,
+      "title": "Contact us",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Terms.dc.html",
+      "x": 7600,
+      "y": 0,
+      "w": 1440,
+      "h": 2363,
+      "title": "Terms & Conditions",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Privacy.dc.html",
+      "x": 9120,
+      "y": 0,
+      "w": 1440,
+      "h": 2147,
+      "title": "Privacy Policy",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Logo.dc.html",
+      "x": 10640,
+      "y": 0,
+      "w": 1200,
+      "h": 760,
+      "title": "Kai logo sheet"
+    }
+  ],
+  "launch": {
+    "view": "focused",
+    "file": "Main.dc.html"
+  }
+}
