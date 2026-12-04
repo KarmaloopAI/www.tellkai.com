@@ -24,7 +24,7 @@ app:
   trial_days: 14
 
 # SEO (jekyll-seo-tag)
-logo: /assets/img/apple-touch-icon.png
+logo: /assets/img/icon-512.png
 defaults:
   - scope:
       path: ""
@@ -53,6 +53,7 @@ markdown: kramdown
 exclude:
   - design/
   - README.md
+  - assets/logo/README.md
   - Gemfile
   - Gemfile.lock
   - vendor/

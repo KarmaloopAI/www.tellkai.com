@@ -28,6 +28,7 @@ this matches the versions GitHub builds with.
 | Other pages | `integrations.html`, `pricing.html`, `contact.html`, `terms.md`, `privacy.md` |
 | Styles | `assets/css/main.css` |
 | Scripts | `assets/js/` |
+| Logo files for use anywhere | `assets/logo/` (see its `README.md`) |
 
 Restart `jekyll serve` after editing `_config.yml`.
 
