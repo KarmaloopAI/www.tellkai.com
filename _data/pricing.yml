@@ -1,23 +1,41 @@
-# Everything in [BRACKETS] is a placeholder from the design. Replace before launch,
-# then set `note` to "" to remove the line under the cards.
-note: PLACEHOLDER PLANS · REPLACE NAMES, PRICES AND INCLUSIONS BEFORE LAUNCH
-
 plans:
   - name: FREE TRIAL
     trial: true          # price shows app.trial_days from _config.yml
-    summary: "For getting your first channel answered. [TRIAL LIMITS]"
-    features: ["[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]"]
+    summary: "For getting your first channel answered. Full access to core features for {{ site.app.trial_days }} days, one connected channel, fair-use volume."
+    features:
+      - "All core features for {{ site.app.trial_days }} days"
+      - "One connected channel (email, chat or voice)"
+      - "Fair-use conversation volume"
+      - "No payment details required"
     cta: signup
     featured: false
-  - name: "[PLAN NAME]"
-    price: "[YOUR PRICE]"
-    summary: "For teams running support on email, chat and voice. [BILLING PERIOD]"
-    features: ["[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]"]
+  - name: "Starter"
+    price: "$49/mo"
+    summary: "For teams getting started with support on one channel. Billed monthly."
+    features:
+      - "One connected channel"
+      - "1,000 AI-handled conversations per month"
+      - "Shared inbox and conversation history"
+      - "Standard email support"
+    cta: signup
+    featured: false
+  - name: "Scale Up"
+    price: "$199/mo"
+    summary: "For teams running support on email, chat and voice. Billed monthly."
+    features:
+      - "Unlimited connected channels"
+      - "5,000 AI-handled conversations per month"
+      - "Integrations and API access"
+      - "Priority support"
     cta: signup
     featured: true
-  - name: "[PLAN NAME]"
-    price: "[YOUR PRICE]"
-    summary: "For higher volumes and custom integrations. [TERMS]"
-    features: ["[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]", "[WHAT'S INCLUDED]"]
+  - name: "Enterprise"
+    price: "Contact Sales"
+    summary: "For higher volumes and custom integrations. Custom terms and billing."
+    features:
+      - "Custom conversation volumes"
+      - "Custom integrations and SLAs"
+      - "Dedicated support and onboarding"
+      - "Security review and custom terms"
     cta: contact
     featured: false
