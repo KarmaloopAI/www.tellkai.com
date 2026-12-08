@@ -1,0 +1,35 @@
+# Kai
+
+> Kai is a customer-support AI product by Gritsa. It handles customer support and inbound
+> communications across email, chat and voice, with one conversation and one context from start
+> to finish.
+
+Kai connects to the business systems a support team already runs, including Salesforce, HubSpot,
+Microsoft Dynamics 365, Zoho CRM and Oracle NetSuite, through the Model Context Protocol (MCP),
+the open standard for giving AI agents governed access to data and actions.
+
+## How Kai is priced
+
+- Free trial: full access to core features for 14 days, one connected channel, no payment
+  details required.
+- Starter: $49/mo, one connected channel, 1,000 AI-handled conversations per month, shared
+  inbox and conversation history, standard email support.
+- Scale Up: $199/mo, unlimited connected channels, 5,000 AI-handled conversations per month,
+  integrations and API access, priority support.
+- Enterprise: custom conversation volumes, custom integrations and SLAs, dedicated support and
+  onboarding, security review and custom terms. Contact sales.
+
+## Pages
+
+- [Home](https://tellkai.com/): what Kai does and who it is for.
+- [Integrations](https://tellkai.com/integrations/): the systems Kai connects to through MCP.
+- [Pricing](https://tellkai.com/pricing/): plans, prices and what each includes.
+- [Blog](https://tellkai.com/blog/): field notes on support that runs itself.
+- [Contact](https://tellkai.com/contact/): how to reach a person.
+- [Terms](https://tellkai.com/terms/) and [Privacy](https://tellkai.com/privacy/).
+
+## Company
+
+Kai is built by Gritsa. Gritsa Ltd, 66 Paul Street, London, England, EC2A 4NA. Gritsa
+Technologies (India), Unit A-132, Logix Technova, Sector-132, NOIDA (UP) 201304, India.
+Contact: support@tellkai.com.
