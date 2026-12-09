@@ -1,9 +1,9 @@
 plans:
   - name: FREE TRIAL
     trial: true          # price shows app.trial_days from _config.yml
-    summary: "For getting your first channel answered. Full access to core features for {{ site.app.trial_days }} days, one connected channel, fair-use volume."
+    summary: "For getting your first channel answered. Full access to core features for 14 days, one connected channel, fair-use volume."
     features:
-      - "All core features for {{ site.app.trial_days }} days"
+      - "All core features for 14 days"
       - "One connected channel (email, chat or voice)"
       - "Fair-use conversation volume"
       - "No payment details required"
