@@ -153,19 +153,28 @@ Content should be easy for LLM-powered answer engines to cite:
 
 ## 8. Privacy / compliance guardrails
 
-- **Any new third-party script** (analytics, chat widget, fonts, embeds)
+- **Google Tag Manager is the only analytics tag.** It loads on every page
+  from `_includes/head.html` (container ID: `gtm_container_id` in
+  `_config.yml`) using **Google Consent Mode v2**. `analytics_storage` and the
+  advertising signals (`ad_storage`, `ad_user_data`, `ad_personalization`)
+  default to `'denied'`, and `site.js` grants `analytics_storage` only when the
+  visitor chooses `'all'` (via the `'kai:consent'` event). Keep the consent
+  defaults **before** the Tag Manager loader, never grant a signal without the
+  visitor's choice, and keep the advertising signals denied (we run no ads).
+- **Any other new third-party script** (chat widget, fonts, embeds, pixels)
   **MUST**:
   1. be gated behind the `'kai:consent'` event listener in
      `assets/js/site.js` (load only when consent is `'all'`), and
   2. be listed in the cookie table in `privacy.md` **before shipping**.
-- **Never load analytics tags unconditionally.** GA4 is currently a stub:
-  `loadAnalytics()` in `site.js` contains a commented gtag snippet awaiting
-  a measurement ID (`GA4_MEASUREMENT_ID` TODO). When adding GA4, fill in the
-  ID, keep it inside `loadAnalytics()`, and update `privacy.md` §5.
+- Keep the cookie banner text and `privacy.md` §5 accurate to what the tag
+  does: with consent denied it sets no analytics cookies but can still send
+  anonymous, cookieless signals to Google Analytics.
 - Cookie consent state lives in `localStorage` under the **versioned key
-  `kai-cookie-v1`**. If consent semantics change, bump to `kai-cookie-v2`
-  (and update read/write paths and `privacy.md`) so users are re-prompted.
-  Never store consent under an unversioned key.
+  `kai-cookie-v2`** (bumped from `v1` when Consent Mode was added). It is read
+  in two places: `assets/js/site.js` and the inline script in
+  `_includes/head.html`. If consent semantics change, bump to `kai-cookie-v3`
+  in both (and update `privacy.md`) so users are re-prompted. Never store
+  consent under an unversioned key.
 - **Never commit secrets, API keys, or tokens** — not in `_config.yml`, not
   in JS, not in front matter. There are none today; keep it that way.
 

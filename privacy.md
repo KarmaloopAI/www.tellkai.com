@@ -17,7 +17,7 @@ last_updated: "December 2026"
 - **Account details** you give us, such as name, work email and company.
 - **Usage information** about how you use the site and product, such as pages visited and features used.
 - **Communication content** when you contact us, such as support emails.
-- **Technical information** such as IP address, browser type and device, collected through cookies (see section 5).
+- **Technical information** such as IP address, browser type and device, collected through cookies and similar technologies (see section 5).
 
 We do not collect special-category data, and we do not ask children to use Kai.
 
@@ -35,10 +35,10 @@ We use essential cookies to run the site. With your consent we also use analytic
 
 | Category | Purpose | Provider | Storage |
 |---|---|---|---|
-| Essential | Remembers your cookie choice | First party (tellkai.com) | Local storage (`kai-cookie-v1`) |
-| Analytics (consent required) | Understands how the site is used, in aggregate | Google Tag Manager and Google Analytics (Google Ireland Ltd) | First-party cookies set by Google Analytics |
+| Essential | Remembers your cookie choice | First party (tellkai.com) | Local storage (`kai-cookie-v2`) |
+| Analytics (consent required) | Understands how the site is used, in aggregate | Google Tag Manager and Google Analytics (Google Ireland Ltd) | First-party cookies set by Google Analytics, only after you accept |
 
-Analytics cookies are only set after you accept them in the cookie banner. If you decline, no analytics tags load.
+Analytics cookies are only set after you accept them in the cookie banner. Our Google tag loads on every page. If you decline, it sets no analytics cookies and stores no identifier on your device, but it can still send anonymous, cookieless signals to Google Analytics, such as the page you visited, so that we can count visits in aggregate.
 
 ## 6. Sharing
 

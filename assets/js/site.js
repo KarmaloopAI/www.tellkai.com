@@ -2,37 +2,23 @@
 (function () {
   'use strict';
 
-  var KEY = 'kai-cookie-v1';
+  // Keep in sync with the consent key read in _includes/head.html.
+  var KEY = 'kai-cookie-v2';
   var banner = document.querySelector('[data-cookie-banner]');
   if (!banner) return;
 
   function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function save(value) { try { localStorage.setItem(KEY, value); } catch (e) {} }
 
-  // Analytics loader (Google Tag Manager). Only called when the visitor accepts
-  // all cookies, so no analytics tag loads before consent.
-  var GTM_CONTAINER_ID = 'GTM-WP3PK7CT';
-  function loadAnalytics() {
-    if (window.kaiAnalyticsLoaded) return;
-    window.kaiAnalyticsLoaded = true;
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { window.dataLayer.push(arguments); }
-    window.gtag = gtag;
-    // Start event Tag Manager needs so its page view triggers fire.
-    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
-    gtag('js', new Date());
-    var script = document.createElement('script');
-    script.async = true;
-    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_CONTAINER_ID;
-    document.head.appendChild(script);
-  }
-
-  // Wire the consent event to the analytics loader. Fires on page load for
-  // returning visitors who already consented, and whenever consent changes.
+  // Google Consent Mode. The Google tag is on every page with analytics storage
+  // denied (see _includes/head.html), and a returning visitor's saved choice is
+  // applied there. This tells it when the choice changes on the page.
   document.addEventListener('kai:consent', function (event) {
-    if (event.detail === 'all') loadAnalytics();
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('consent', 'update', {
+      analytics_storage: event.detail === 'all' ? 'granted' : 'denied'
+    });
   });
-  if (read() === 'all') loadAnalytics();
 
   if (!read()) banner.hidden = false;
 
@@ -42,7 +28,7 @@
     var choice = button.getAttribute('data-cookie-choice');
     save(choice);
     banner.hidden = true;
-    // Load analytics from a listener on this event, and only when the choice is "all".
+    // The consent listener above passes the choice on to the Google tag.
     document.dispatchEvent(new CustomEvent('kai:consent', { detail: choice }));
   });
 

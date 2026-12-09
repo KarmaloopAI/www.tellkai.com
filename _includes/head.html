@@ -1,6 +1,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% unless site.gtm_container_id == blank %}
+  <script>
+    // Google Tag Manager with Google Consent Mode v2. Analytics storage and all
+    // advertising signals start denied; site.js grants analytics storage when the
+    // visitor chooses "Accept all". Keep the consent key in sync with site.js.
+    // Skipped on localhost so local previews do not count as visits.
+    (function (w, d) {
+      if (/^(localhost|127\.0\.0\.1|\[::1\])$/.test(w.location.hostname)) return;
+      var layer = w.dataLayer = w.dataLayer || [];
+      function gtag() { layer.push(arguments); }
+      w.gtag = gtag;
+      gtag('consent', 'default', {
+        analytics_storage: 'denied',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied'
+      });
+      try {
+        if (w.localStorage.getItem('kai-cookie-v2') === 'all') gtag('consent', 'update', { analytics_storage: 'granted' });
+      } catch (e) {}
+      layer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      gtag('js', new Date());
+      var script = d.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtm.js?id={{ site.gtm_container_id }}';
+      d.head.appendChild(script);
+    })(window, document);
+  </script>
+  {% endunless %}
   {% seo %}
   {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
   <meta name="theme-color" content="#120B27">

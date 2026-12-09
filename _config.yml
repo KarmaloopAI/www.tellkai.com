@@ -23,6 +23,10 @@ app:
   sign_up_url: https://app.tellkai.com/auth/?mode=signup
   trial_days: 14
 
+# Analytics: Google Tag Manager, on every page with Google Consent Mode
+# (see _includes/head.html). Leave blank to turn it off.
+gtm_container_id: GTM-WP3PK7CT
+
 # SEO (jekyll-seo-tag)
 logo: /assets/img/icon-512.png
 defaults:
