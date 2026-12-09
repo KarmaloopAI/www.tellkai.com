@@ -36,7 +36,7 @@ We use essential cookies to run the site. With your consent we also use analytic
 | Category | Purpose | Provider | Storage |
 |---|---|---|---|
 | Essential | Remembers your cookie choice | First party (tellkai.com) | Local storage (`kai-cookie-v1`) |
-| Analytics (consent required) | Understands how the site is used, in aggregate | Google Analytics 4 (Google Ireland Ltd) | First-party cookies set by GA4 |
+| Analytics (consent required) | Understands how the site is used, in aggregate | Google Tag Manager and Google Analytics (Google Ireland Ltd) | First-party cookies set by Google Analytics |
 
 Analytics cookies are only set after you accept them in the cookie banner. If you decline, no analytics tags load.
 
