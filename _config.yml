@@ -53,6 +53,7 @@ markdown: kramdown
 exclude:
   - design/
   - README.md
+  - AGENTS.md
   - assets/logo/README.md
   - Gemfile
   - Gemfile.lock
