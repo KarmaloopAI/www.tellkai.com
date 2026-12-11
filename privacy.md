@@ -1,10 +1,10 @@
 ---
 layout: legal
-title: "Privacy Policy"
+title: "Privacy Policy for Kai"
 permalink: /privacy/
 eyebrow: Legal
 lede: "What we collect, why, and the choices you have."
-description: "What we collect, why, and the choices you have."
+description: "How Kai and tellkai.com collect, use and protect your data, and the choices you have."
 narrow: true
 last_updated: "December 2026"
 ---

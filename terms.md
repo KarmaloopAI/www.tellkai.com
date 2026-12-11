@@ -1,10 +1,10 @@
 ---
 layout: legal
-title: "Terms & Conditions"
+title: "Terms of Service for Kai"
 permalink: /terms/
 eyebrow: Legal
 lede: "The rules for using Kai and tellkai.com."
-description: "The rules for using Kai and tellkai.com."
+description: "The terms that govern your use of Kai, the Kai support agent and tellkai.com."
 narrow: true
 last_updated: "December 2026"
 ---

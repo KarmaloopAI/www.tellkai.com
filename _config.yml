@@ -59,6 +59,7 @@ exclude:
   - README.md
   - AGENTS.md
   - assets/logo/README.md
+  - assets/logo/pdf
   - Gemfile
   - Gemfile.lock
   - vendor/
