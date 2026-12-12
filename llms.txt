@@ -25,6 +25,8 @@ the open standard for giving AI agents governed access to data and actions.
 - [Integrations](https://tellkai.com/integrations/): the systems Kai connects to through MCP.
 - [Kai for Shopify stores](https://tellkai.com/integrations/shopify/): AI customer support for
   Shopify stores, with catalog and order context over MCP.
+- [WhatsApp Business API pricing in India](https://tellkai.com/blog/whatsapp-business-api-pricing-india/):
+  Meta's INR rate card explained, with GST, free windows and what an AI agent changes.
 - [Pricing](https://tellkai.com/pricing/): plans, prices and what each includes.
 - [Blog](https://tellkai.com/blog/): field notes on support that runs itself.
 - [Contact](https://tellkai.com/contact/): how to reach a person.
