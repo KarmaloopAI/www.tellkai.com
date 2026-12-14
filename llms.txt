@@ -27,6 +27,8 @@ the open standard for giving AI agents governed access to data and actions.
   Shopify stores, with catalog and order context over MCP.
 - [Kai for WooCommerce stores](https://tellkai.com/integrations/woocommerce/): AI customer
   support for WooCommerce stores, with catalog and order context over MCP.
+- [Kai for Wix sites](https://tellkai.com/integrations/wix/): AI customer support for Wix
+  sites, with catalog, booking and business data over MCP.
 - [WhatsApp Business API pricing in India](https://tellkai.com/blog/whatsapp-business-api-pricing-india/):
   Meta's INR rate card explained, with GST, free windows and what an AI agent changes.
 - [Pricing](https://tellkai.com/pricing/): plans, prices and what each includes.
