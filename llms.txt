@@ -33,6 +33,8 @@ the open standard for giving AI agents governed access to data and actions.
   support for BigCommerce stores, with catalog, cart and order context over MCP.
 - [Kai for Webflow sites](https://tellkai.com/integrations/webflow/): AI customer support for
   Webflow sites, with site content, forms and business data over MCP.
+- [Kai for Magento stores](https://tellkai.com/integrations/magento/): AI customer support for
+  Magento and Adobe Commerce stores, with catalog, cart and order context over MCP.
 - [WhatsApp Business API pricing in India](https://tellkai.com/blog/whatsapp-business-api-pricing-india/):
   Meta's INR rate card explained, with GST, free windows and what an AI agent changes.
 - [Pricing](https://tellkai.com/pricing/): plans, prices and what each includes.
