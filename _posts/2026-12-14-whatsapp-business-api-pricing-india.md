@@ -101,11 +101,15 @@ An AI support agent on WhatsApp changes both. It answers the where-is-my-order q
 reply instead of a back-and-forth. It handles the conversation at 2am without a shift. It hands
 the genuinely hard cases to your team with the context already attached.
 
-Kai, our customer-support AI, connects to WhatsApp through the WhatsApp Business API and answers
-from your order and catalog data over MCP. The Meta charges stay the same; the number of charged
-messages per resolution drops, and the number of conversations your team touches drops with it.
-If you want to see what that looks like on your own volume, Kai has a 14-day free trial with no
-payment details, and the plan pricing is on our [pricing page](/pricing/).
+Kai, our customer-support AI, covers email, website chat and phone. It does not connect to
+WhatsApp today. If your support volume lives on WhatsApp, Meta's own Business AI inside the
+WhatsApp Business app is the first thing to switch on there. Where Kai changes the math is
+everything around the WhatsApp conversation: the order questions that arrive by email, the
+chat widget on your site, and the phone calls after hours. The Meta charges stay the same;
+the number of conversations your team touches drops with it. If you want to see what that
+looks like on your own volume, Kai has a 14-day free trial with no payment details, the plan
+pricing is on our [pricing page](/pricing/), and [Kai for small business in
+India](/small-business/) explains where WhatsApp fits in a small team's support setup.
 
 ## Check the source before you budget
 
