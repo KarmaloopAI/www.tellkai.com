@@ -61,3 +61,10 @@ Starter is $49 per month with one connected channel and 1,000 AI-handled convers
 Scale Up is $199 per month with unlimited channels, 5,000 conversations and API access.
 Enterprise is custom. Every plan starts with a 14-day free trial, no payment details. Full
 details on the [pricing page](/pricing/).
+
+## Kai on other platforms
+
+Kai also answers customers for [Shopify](/integrations/shopify/),
+[WooCommerce](/integrations/woocommerce/), [Wix](/integrations/wix/),
+[BigCommerce](/integrations/bigcommerce/) and [Magento](/integrations/magento/) stores,
+with the same one-conversation model and live data over MCP.
