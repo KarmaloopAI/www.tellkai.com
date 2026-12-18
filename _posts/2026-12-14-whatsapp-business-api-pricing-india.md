@@ -104,7 +104,8 @@ the genuinely hard cases to your team with the context already attached.
 Kai, our customer-support AI, covers email, website chat and phone. It does not connect to
 WhatsApp today. If your support volume lives on WhatsApp, Meta's own Business AI inside the
 WhatsApp Business app is the first thing to switch on there. Where Kai changes the math is
-everything around the WhatsApp conversation: the order questions that arrive by email, the
+everything around the WhatsApp conversation: the order questions that arrive by email (for a
+store, that is most of them; see [Kai for Shopify stores](/integrations/shopify/)), the
 chat widget on your site, and the phone calls after hours. The Meta charges stay the same;
 the number of conversations your team touches drops with it. If you want to see what that
 looks like on your own volume, Kai has a 14-day free trial with no payment details, the plan
