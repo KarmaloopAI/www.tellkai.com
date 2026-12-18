@@ -5,7 +5,7 @@ permalink: /integrations/webflow/
 eyebrow: Integrations
 heading: Kai answers your Webflow site's visitors.
 lede: Kai is a customer-support AI that answers email, chat and phone for businesses running on Webflow, using your site content and business data through the Model Context Protocol.
-description: Kai is AI customer support for Webflow sites. It answers email, chat and phone with live site content and business context, connected over the Model Context Protocol.
+description: Kai is AI customer support for Webflow sites. It answers email, chat and phone with live site content and business context, connected over MCP.
 ---
 
 Kai is a customer-support AI agent by Gritsa. It answers your customers on email, chat and

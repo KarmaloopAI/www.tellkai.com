@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "WhatsApp Business API pricing in India: what Meta charges per message"
-description: "Meta's India rates for the WhatsApp Business API are 0.8631 rupees per marketing message and 0.115 per utility, authentication or service message. Here is the full math, with GST, and what it means for a support budget."
+title: "WhatsApp Business API pricing in India: Meta's rates per message"
+description: "Meta's WhatsApp Business API rates in India: 0.8631 rupees per marketing message, 0.115 per utility, authentication or service message. Full math with GST."
 date: 2026-12-14 09:00:00 +0530
 author: Devam Noxa
 ---

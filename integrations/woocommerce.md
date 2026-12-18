@@ -5,7 +5,7 @@ permalink: /integrations/woocommerce/
 eyebrow: Integrations
 heading: Kai answers your WooCommerce store's customers.
 lede: Kai is a customer-support AI that answers email, chat and phone for WooCommerce stores, using live product and order data through the Model Context Protocol.
-description: Kai is AI customer support for WooCommerce stores. It answers email, chat and phone with live catalog and order context, connected over the Model Context Protocol.
+description: Kai is AI customer support for WooCommerce stores. It answers email, chat and phone with live catalog and order context, connected over MCP.
 ---
 
 Kai is a customer-support AI agent by Gritsa. It answers your customers on email, chat and

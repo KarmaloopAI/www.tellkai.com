@@ -5,7 +5,7 @@ permalink: /small-business/
 eyebrow: Kai for small business
 heading: Support that answers when you cannot.
 lede: Kai is a customer-support AI for small businesses in India. It answers email, website chat and phone with one shared conversation, hands off to you when it should, and starts with a 14-day free trial.
-description: AI customer support for small business in India. Kai answers email, chat and phone for small teams, works with Zoho CRM and other tools over MCP, and starts free for 14 days.
+description: AI customer support for small business in India. Kai answers email, chat and phone for small teams, works with Zoho CRM over MCP, and starts free for 14 days.
 ---
 
 Kai is a customer-support AI agent by Gritsa. It answers your customers on email, website

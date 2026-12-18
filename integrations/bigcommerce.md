@@ -5,7 +5,7 @@ permalink: /integrations/bigcommerce/
 eyebrow: Integrations
 heading: Kai answers your BigCommerce store's shoppers.
 lede: Kai is a customer-support AI that answers email, chat and phone for BigCommerce stores, using live catalog, cart and order context through the Model Context Protocol.
-description: Kai is AI customer support for BigCommerce stores. It answers email, chat and phone with live catalog, cart and order context, connected over the Model Context Protocol.
+description: Kai is AI customer support for BigCommerce stores. It answers email, chat and phone with live catalog, cart and order context, connected over MCP.
 ---
 
 Kai is a customer-support AI agent by Gritsa. It answers your customers on email, chat and

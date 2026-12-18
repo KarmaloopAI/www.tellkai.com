@@ -5,7 +5,7 @@ permalink: /integrations/magento/
 eyebrow: Integrations
 heading: Kai answers your Magento store's shoppers.
 lede: Kai is a customer-support AI that answers email, chat and phone for Magento and Adobe Commerce stores, using live catalog, cart and order context through the Model Context Protocol.
-description: Kai is AI customer support for Magento stores. It answers email, chat and phone with live catalog, cart and order context, connected over the Model Context Protocol.
+description: Kai is AI customer support for Magento stores. It answers email, chat and phone with live catalog, cart and order context, connected over MCP.
 ---
 
 Kai is a customer-support AI agent by Gritsa. It answers your customers on email, chat and

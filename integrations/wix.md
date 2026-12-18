@@ -5,7 +5,7 @@ permalink: /integrations/wix/
 eyebrow: Integrations
 heading: Kai answers your Wix site's customers.
 lede: Kai is a customer-support AI that answers email, chat and phone for Wix sites, using live catalog, booking and business data through the Model Context Protocol.
-description: Kai is AI customer support for Wix sites. It answers email, chat and phone with live product, service and business context, connected over the Model Context Protocol.
+description: Kai is AI customer support for Wix sites. It answers email, chat and phone with live product, service and business context, connected over MCP.
 ---
 
 Kai is a customer-support AI agent by Gritsa. It answers your customers on email, chat and
