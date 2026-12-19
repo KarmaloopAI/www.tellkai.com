@@ -1,6 +1,6 @@
 ---
 layout: legal
-title: "Privacy Policy for Kai"
+title: "Privacy Policy for Kai: What We Collect and Why"
 permalink: /privacy/
 eyebrow: Legal
 lede: "What we collect, why, and the choices you have."
