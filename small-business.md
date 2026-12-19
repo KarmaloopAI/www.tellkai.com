@@ -66,6 +66,13 @@ and it sees only what those connections allow.
   the reply match what the site says today.
 - **Your rules.** Goals, guardrails, tone and handoff rules live in the Strategy Center.
   You write them in plain language and change them without a developer.
+- **Your store, if you have one.** Kai answers the where-is-my-order and can-I-return-this
+  questions from your store's live catalog and order data. Store guides: [AI customer
+  support for Shopify stores](/integrations/shopify/), [AI customer support for WooCommerce
+  stores](/integrations/woocommerce/), [AI customer support for Wix sites](/integrations/wix/),
+  [AI customer support for BigCommerce stores](/integrations/bigcommerce/),
+  [AI customer support for Webflow sites](/integrations/webflow/) and [AI customer support
+  for Magento stores](/integrations/magento/).
 - **Your other tools.** See the [full integrations list](/integrations/).
 
 ## What it costs
